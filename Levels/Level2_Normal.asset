@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a655e90f08877d46bf60c28717840d4, type: 3}
+  m_Name: Level2_Normal
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelName: NORMAL
+  themeColor: {r: 1, g: 0.6, b: 0.2, a: 1}
+  timeLimit: 60
+  targetMoney: 5000
+  interval: 0.8
+  speed: 3
+  goldRate: 0.1
+  silverRate: 0.3
+  speedUpPerSecond: 0.03
+  maxSpeed: 6
+  feverTime: 10
+  feverInterval: 0.15
+  feverCoinsPerSpawn: 2
+  feverGoldRate: 0.25
+  feverSilverRate: 0.4

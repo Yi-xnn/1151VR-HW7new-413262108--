@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a655e90f08877d46bf60c28717840d4, type: 3}
+  m_Name: Level3_Hard
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelName: HARD
+  themeColor: {r: 0.9, g: 0.3, b: 0.35, a: 1}
+  timeLimit: 45
+  targetMoney: 6000
+  interval: 0.6
+  speed: 4
+  goldRate: 0.08
+  silverRate: 0.27
+  speedUpPerSecond: 0.06
+  maxSpeed: 8
+  feverTime: 10
+  feverInterval: 0.12
+  feverCoinsPerSpawn: 3
+  feverGoldRate: 0.2
+  feverSilverRate: 0.35
