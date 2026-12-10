@@ -1,7 +1,14 @@
 # 1151VR-HW7new-413262108--
 # 作業七：小雞接錢幣 Chick Coin Catch
 
-## 操作方式
+## 1. 遊戲畫面
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/557269db-a758-498d-beed-c8278e6c4f42" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/42823b84-3537-4e7e-abec-dbec2e009172" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3bcc4636-50dc-4f54-b496-2aeafed03f98" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3974cd19-16b0-4525-8139-cd8c80810d02" />
+
+## 2. 操作方式
 
 | 畫面 | 按鍵 | 動作 |
 |---|---|---|
@@ -17,7 +24,7 @@
 
 ---
 
-## 遊戲簡介
+## 3. 遊戲簡介
 
 一隻**黃色小雞**在有圍欄的 **3D 草地場地**上，用 WASD **前後左右**跑來跑去，接住從天上掉下來的**金幣 (1000)、銀幣 (100)、銅幣 (10)**。
 
@@ -29,7 +36,7 @@
 
 ---
 
-## 關卡
+## 4. 關卡
 
 | | **EASY** | **NORMAL** | **HARD** |
 |---|---|---|---|
