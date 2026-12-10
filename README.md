@@ -15,14 +15,6 @@
 
 > 遊戲一開始也會在畫面中間顯示操作說明（HOW TO PLAY），倒數 3、2、1、GO! 才開始。
 
-| 選單 | 開場說明 + 倒數 | 遊戲中 |
-|---|---|---|
-| ![選單](screenshots/menu.png) | ![開場](screenshots/start.png) | ![遊戲](screenshots/game.png) |
-
-| 得分特效（接到金幣） | 結果 |
-|---|---|
-| ![得分](screenshots/score.png) | ![結果](screenshots/result.png) |
-
 ---
 
 ## ⭐ 所有特色總整理
